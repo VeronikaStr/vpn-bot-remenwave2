@@ -25,7 +25,7 @@ APScheduler==3.11.0
 # Утилиты
 python-dateutil==2.9.0.post0
 pytz==2023.4
-cryptography>=41.0.0
+cryptography>=48.0.0
 qrcode[pil]==7.4.2
 
 # Для работы с версиями
